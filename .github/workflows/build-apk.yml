@@ -51,7 +51,7 @@ jobs:
           cp openclaw-android/package.json "$BUNDLE/package.json"
           cd "$BUNDLE"
           npm install --omit=dev --ignore-scripts --no-audit --no-fund
-          cd ../../../../..
+          cd "$GITHUB_WORKSPACE"
           du -sh "$BUNDLE"
 
       - name: Download Termux bootstrap
