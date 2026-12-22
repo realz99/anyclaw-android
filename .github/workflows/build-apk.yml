@@ -38,8 +38,8 @@ jobs:
         working-directory: openclaw-android
         run: |
           npm install --no-audit --no-fund
-          npm run build:frontend
-          npm run build:cli
+          npx vite build
+          npx tsup
 
       - name: Bundle server into APK assets
         run: |
